@@ -1,0 +1,29 @@
+{% extends "notes/base.html" %}
+{% block content %}
+
+
+<body>
+    <h3>
+        Notes lists
+    </h3>
+    <table>
+        <tr>
+            <th>title</th>
+            <th>description</th>
+            <th>action</th>
+        </tr>
+        <tr>
+            {% for n in notes %}
+            <td>{{ n.title }}</td>
+            <td>{{ n.description }}</td>
+            <td>
+                <a href="#">Edit</a>
+                <a href="#">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+  
+    
+</body>
+{% endblock content %}
